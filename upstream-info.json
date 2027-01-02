@@ -14,18 +14,18 @@
     "releaseDate": "2026-01-09T17:07:36.792Z"
   },
   "preprod": {
-    "version": "9.9.10353",
+    "version": "9.9.10503",
     "files": [
       {
-        "url": "ShadowPCBeta-9.9.10353.AppImage",
-        "sha512": "MnD2H6NwNJZnaui+BoDj4INKQysNndz+Go0+kgDUgm+qqyhr+EQA/iyLIj9NPVpWCwO3hi+JGoSwZdux5BP2iQ==",
-        "size": 253843088,
-        "blockMapSize": 263844
+        "url": "ShadowPCBeta-9.9.10503.AppImage",
+        "sha512": "ASYFxZo6uC5bwoZ7GFjpFkz8JvAbiyaGR/f0SgpT+f4rU7fw8j5FA1m4cWvIFkGYCjbhL2zTy3plzXqjE2zLdw==",
+        "size": 288589439,
+        "blockMapSize": 300691
       }
     ],
-    "path": "ShadowPCBeta-9.9.10353.AppImage",
-    "sha512": "MnD2H6NwNJZnaui+BoDj4INKQysNndz+Go0+kgDUgm+qqyhr+EQA/iyLIj9NPVpWCwO3hi+JGoSwZdux5BP2iQ==",
-    "releaseDate": "2026-01-07T08:42:42.036Z"
+    "path": "ShadowPCBeta-9.9.10503.AppImage",
+    "sha512": "ASYFxZo6uC5bwoZ7GFjpFkz8JvAbiyaGR/f0SgpT+f4rU7fw8j5FA1m4cWvIFkGYCjbhL2zTy3plzXqjE2zLdw==",
+    "releaseDate": "2026-12-16T14:45:13.763Z"
   },
   "testing": {
     "version": "9.9.10502",
